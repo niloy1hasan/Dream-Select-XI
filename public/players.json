@@ -1,0 +1,182 @@
+[
+  {
+    "player_name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 92,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm orthodox spin",
+    "price_bdt": 7500000
+  },
+  {
+    "player_name": "Virat Kohli",
+    "country": "India",
+    "playing_role": "Batsman",
+    "rating": 95,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "price_bdt": 9000000
+  },
+  {
+    "player_name": "Steve Smith",
+    "country": "Australia",
+    "playing_role": "Batsman",
+    "rating": 90,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm leg spin",
+    "price_bdt": 8200000
+  },
+  {
+    "player_name": "Kane Williamson",
+    "country": "New Zealand",
+    "playing_role": "Batsman",
+    "rating": 89,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off spin",
+    "price_bdt": 7800000
+  },
+  {
+    "player_name": "Joe Root",
+    "country": "England",
+    "playing_role": "Batsman",
+    "rating": 87,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off spin",
+    "price_bdt": 7200000
+  },
+  {
+    "player_name": "Babar Azam",
+    "country": "Pakistan",
+    "playing_role": "Batsman",
+    "rating": 93,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off break",
+    "price_bdt": 8600000
+  },
+  {
+    "player_name": "David Warner",
+    "country": "Australia",
+    "playing_role": "Batsman",
+    "rating": 85,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm leg spin",
+    "price_bdt": 6900000
+  },
+  {
+    "player_name": "Ben Stokes",
+    "country": "England",
+    "playing_role": "All-rounder",
+    "rating": 91,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm medium fast",
+    "price_bdt": 8800000
+  },
+  {
+    "player_name": "Rashid Khan",
+    "country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 88,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm leg spin",
+    "price_bdt": 7000000
+  },
+  {
+    "player_name": "Jasprit Bumrah",
+    "country": "India",
+    "playing_role": "Bowler",
+    "rating": 94,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "price_bdt": 9500000
+  },
+  {
+    "player_name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": 82,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm off break",
+    "price_bdt": 6400000
+  },
+  {
+    "player_name": "Quinton de Kock",
+    "country": "South Africa",
+    "playing_role": "Wicketkeeper Batsman",
+    "rating": 86,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm off break",
+    "price_bdt": 7100000
+  },
+  {
+    "player_name": "Andre Russell",
+    "country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 89,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "price_bdt": 8400000
+  },
+  {
+    "player_name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "playing_role": "Wicketkeeper Batsman",
+    "rating": 81,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off break",
+    "price_bdt": 6000000
+  },
+  {
+    "player_name": "Mitchell Starc",
+    "country": "Australia",
+    "playing_role": "Bowler",
+    "rating": 90,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast",
+    "price_bdt": 8700000
+  },
+  {
+    "player_name": "Trent Boult",
+    "country": "New Zealand",
+    "playing_role": "Bowler",
+    "rating": 88,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Left-arm fast medium",
+    "price_bdt": 7300000
+  },
+  {
+    "player_name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "playing_role": "Bowler",
+    "rating": 87,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast",
+    "price_bdt": 7600000
+  },
+  {
+    "player_name": "Chris Gayle",
+    "country": "West Indies",
+    "playing_role": "Batsman",
+    "rating": 84,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm off spin",
+    "price_bdt": 6700000
+  },
+  {
+    "player_name": "Glenn Maxwell",
+    "country": "Australia",
+    "playing_role": "All-rounder",
+    "rating": 86,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off spin",
+    "price_bdt": 7200000
+  },
+  {
+    "player_name": "Mahmudullah Riyad",
+    "country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 80,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm off spin",
+    "price_bdt": 5900000
+  }
+]
